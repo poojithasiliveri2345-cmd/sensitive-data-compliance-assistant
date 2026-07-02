@@ -1,0 +1,11 @@
+2026-07-02 12:10:11,528 | INFO | compliance_assistant | File 'sample_confidential_doc.txt' passed validation (0.00 MB, .txt).
+2026-07-02 12:10:11,529 | INFO | parser | Parsing document 'sample_confidential_doc.txt' as '.txt'
+2026-07-02 12:10:11,535 | INFO | detector | Detected 16 sensitive data findings.
+2026-07-02 12:12:13,517 | ERROR | qa | QA generation failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-02 12:13:07,874 | ERROR | qa | QA generation failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-02 12:20:45,619 | INFO | compliance_assistant | File 'sample_confidential_doc.txt' passed validation (0.00 MB, .txt).
+2026-07-02 12:20:45,620 | INFO | parser | Parsing document 'sample_confidential_doc.txt' as '.txt'
+2026-07-02 12:20:45,624 | INFO | detector | Detected 16 sensitive data findings.
+2026-07-02 16:48:06,480 | INFO | compliance_assistant | File 'sample_confidential_doc.txt' passed validation (0.00 MB, .txt).
+2026-07-02 16:48:06,481 | INFO | parser | Parsing document 'sample_confidential_doc.txt' as '.txt'
+2026-07-02 16:48:06,485 | INFO | detector | Detected 16 sensitive data findings.

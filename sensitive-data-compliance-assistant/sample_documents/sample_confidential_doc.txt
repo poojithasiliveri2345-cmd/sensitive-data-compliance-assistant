@@ -1,0 +1,23 @@
+CONFIDENTIAL - INTERNAL USE ONLY
+Employee Onboarding Record
+
+Employee Name: Ravi Kumar
+Employee ID: EMP4521
+Email: ravi.kumar@examplecorp.com
+Phone: +91 9876543210
+Aadhaar Number: 2345 6789 0123
+PAN Number: ABCDE1234F
+
+Bank Details:
+Account Number: 123456789012
+IFSC Code: HDFC0001234
+
+System Access:
+API Key: sk-abcdefghijklmnopqrstuvwx1234567890
+password: Summer2026!
+
+Note: This document contains proprietary onboarding information and must
+not be distributed outside the HR department. This is a trade secret
+process document. Do not distribute without written authorization.
+
+Emergency contact card on file ending in 4111 1111 1111 1111.
